@@ -1,0 +1,16 @@
+﻿{
+    "name": "慢病用药知识库",
+    "short_name": "用药知识库",
+    "description": "三层联合用药学习工具",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f9fafb",
+    "theme_color": "#3b82f6",
+    "icons": [
+        {
+            "src": "https://api.iconify.design/noto-v1/books.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        }
+    ]
+}
